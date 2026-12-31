@@ -1,6 +1,13 @@
 ####################
 IOI API Subscription
 ####################
+
+.. warning::
+
+   **This documentation is no longer maintained. Please do not use it.**
+
+   It is no longer being updated and may be out of date. For the latest IOI API documentation, please contact your Bloomberg representative.
+
 This document is for developers who will use the Bloomberg IOI API Server to subscribe to IOI (Indication of Interest) messages from various brokers. 
 
 The subscribed message can be found in  ``IOI<GO>`` function in the Bloomberg terminal.

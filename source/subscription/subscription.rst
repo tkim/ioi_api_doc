@@ -1,5 +1,12 @@
 Bloomberg API Service for IOI API Subscription
 ==============================================
+
+.. warning::
+
+   **This documentation is no longer maintained. Please do not use it.**
+
+   It is no longer being updated and may be out of date. For the latest IOI API documentation, please contact your Bloomberg representative.
+
 For IOI subscription, this is accomplished by referencing ``//blp/ioisub-beta`` as the service name in your program. This command will allow your service  to redirect all IOI API subscription to the test environment.   
 
 Once the client has thoroughly tested the custom-built strategies, they can access the production environment by changing the service name from  ``//blp/ioisub-beta`` to ``//blp/ioisub``.
