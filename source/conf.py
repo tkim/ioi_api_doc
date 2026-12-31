@@ -41,17 +41,6 @@ templates_path = ['_templates']
 # source_suffix = ['.rst', '.md']
 source_suffix = '.rst'
 
-# Deprecation notice, shown at the top of every page.
-rst_prolog = """
-.. warning::
-
-   **This documentation is no longer maintained. Please do not use it.**
-
-   It is no longer being updated and may be out of date. For the
-   latest IOI API documentation, please contact your Bloomberg representative.
-
-"""
-
 # The master toctree document.
 master_doc = 'index'
 

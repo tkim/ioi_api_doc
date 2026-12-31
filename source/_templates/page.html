@@ -1,0 +1,10 @@
+{# Deprecation notice, shown at the top of every page. #}
+{% extends "!page.html" %}
+{% block body %}
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p><strong>This documentation is no longer maintained. Please do not use it.</strong></p>
+<p>It is no longer being updated and may be out of date. For the latest IOI API documentation, please contact your Bloomberg representative.</p>
+</div>
+{{ super() }}
+{% endblock %}
